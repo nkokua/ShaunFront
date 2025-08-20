@@ -1,0 +1,107 @@
+/* 배경을 연한 민트/그린 톤으로 */
+.page {
+  min-height: 100vh;
+  display: flex;
+  font-family: var(--font-geist-sans);
+  background-color: #E6FAF5; /* 로그인 페이지와 동일한 배경색 */
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.registerContainer {
+  background: #ffffff;
+  /* 로그인 페이지와 동일한 테두리 및 그림자 */
+  border: 1px solid #A0F0E0; 
+  border-radius: 16px;
+  padding: 2rem 2.5rem; /* 로그인 컨테이너와 동일한 패딩 */
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.registerContainer h1 {
+  text-align: center;
+  margin-bottom: 2rem; /* 로그인 컨테이너와 동일한 마진 */
+  color: #40DDBA; /* 로그인 컨테이너와 동일한 메인 색상 */
+  font-size: 28px; /* 로그인 컨테이너와 동일한 폰트 크기 */
+}
+
+.registerForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; /* 로그인 폼과 동일한 간격 */
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem; /* 로그인 폼 그룹과 동일한 간격 */
+}
+
+.formGroup label {
+  font-size: 1rem; /* 로그인 폼 그룹 라벨과 동일 */
+  color: #333333; /* 로그인 폼 그룹 라벨과 동일 */
+  font-weight: 500; /* 로그인 폼 그룹 라벨과 동일 */
+}
+
+.formGroup input {
+  padding: 0.8rem; /* 로그인 폼 인풋과 동일 */
+  border: 1px solid #D0D0D0; /* 로그인 폼 인풋과 동일 */
+  border-radius: 8px; /* 로그인 폼 인풋과 동일 */
+  font-size: 1rem;
+  /* caret-color는 사용자 요청에 따라 추가/제거 */
+}
+
+.formGroup input:focus {
+  outline: none;
+  border-color: #40DDBA; /* 로그인 폼 인풋과 동일 */
+  box-shadow: 0 0 0 3px rgba(64, 221, 186, 0.2); /* 로그인 폼 인풋과 동일 */
+}
+
+.registerButton {
+  width: 100%; /* 너비 100% */
+  padding: 14px; /* 로그인 버튼과 동일한 패딩 */
+  background: linear-gradient(to right, #40DDBA, #2CAAA0); /* 로그인 버튼과 동일한 그라데이션 */
+  color: white;
+  border: none;
+  border-radius: 8px; /* 로그인 버튼과 동일한 border-radius */
+  cursor: pointer;
+  font-size: 18px; /* 로그인 버튼과 동일 */
+  font-weight: bold;
+  margin-top: 1rem; /* 로그인 버튼과 동일 */
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(64, 221, 186, 0.3); /* 로그인 버튼과 동일 */
+}
+
+.registerButton:hover {
+  background: linear-gradient(to right, #2CAAA0, #40DDBA); /* 로그인 버튼과 동일 */
+  box-shadow: 0 6px 16px rgba(64, 221, 186, 0.4); /* 로그인 버튼과 동일 */
+}
+
+.error {
+  color: #E74C3C; /* 로그인 페이지와 동일 */
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: -0.5rem; /* 로그인 페이지와 동일 */
+}
+
+.loginLink {
+  text-align: center;
+  color: #40DDBA; /* 로그인 페이지와 동일 */
+  font-size: 1rem; /* 로그인 페이지와 동일 */
+  cursor: pointer;
+  margin-top: 1rem; /* 로그인 페이지와 동일 */
+  text-decoration: none; /* 로그인 페이지와 동일 */
+  transition: color 0.3s ease;
+}
+
+.loginLink:hover {
+  color: #2CAAA0; /* 로그인 페이지와 동일 */
+  text-decoration: underline; /* 로그인 페이지와 동일 */
+}
